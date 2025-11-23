@@ -1,0 +1,10 @@
+ID,Email,Name,Total_Sales,Status
+1,karl.zavala@futurecorp.com,Karl Zavala,73912,Active
+8,david.woods@futurecorp.com,David Woods,22969,Active
+12,richard.smith@futurecorp.com,Richard Smith,21110,Active
+13,michelle.irwin@futurecorp.com,Michelle Irwin,72656,Active
+19,jeffrey.nelson@futurecorp.com,Jeffrey Nelson,83255,Active
+27,brett.banks@futurecorp.com,Brett Banks,25477,Active
+31,melissa.schmitt@futurecorp.com,Melissa Schmitt,89114,Active
+35,rhonda.johnson@futurecorp.com,Rhonda Johnson,46170,Active
+99,REDACTED,REDACTED,945000,GDPR_PURGED
